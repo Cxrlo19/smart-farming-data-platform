@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+data/raw/*.csv
+data/processed/
+data/test_invalid.csv
+
+models/*.joblib
+logs/
+.vscode/
