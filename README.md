@@ -1,5 +1,7 @@
 # Smart Farming Data Engineering & Machine Learning
 
+[![Python tests](https://github.com/Cxrlo19/smart-farming-data-platform/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/Cxrlo19/smart-farming-data-platform/actions/workflows/tests.yml)
+
 ## Overview
 
 An end-to-end agricultural data engineering and machine learning project
@@ -99,6 +101,10 @@ docker compose up -d --build airflow
    the `smart_farming_etl` DAG.
 
 ## Testing
+
+GitHub Actions runs the automated pytest suite on every push and on pull requests targeting `master`. The tests cover ingestion, transformation, CSV storage, and data quality validation; they do not require the Kaggle dataset or a running PostgreSQL database.
+
+To run the same tests locally:
 
 ```bash
 python -m pytest -v
